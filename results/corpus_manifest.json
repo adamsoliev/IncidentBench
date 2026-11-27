@@ -1,0 +1,1224 @@
+{
+  "events": [
+    "oai_hf_incident_2026",
+    "shai_hulud_npm_2025_2026",
+    "react2shell_cve_2025_55182",
+    "axios_npm_2026",
+    "cloudflare_outages_2025_2026",
+    "aws_us_east_1_2025",
+    "chalk_debug_npm_2025"
+  ],
+  "total_documents": 653,
+  "total_words": 287950,
+  "event_counts": {
+    "aws_us_east_1_2025": 72,
+    "axios_npm_2026": 72,
+    "chalk_debug_npm_2025": 38,
+    "cloudflare_outages_2025_2026": 101,
+    "oai_hf_incident_2026": 204,
+    "react2shell_cve_2025_55182": 61,
+    "shai_hulud_npm_2025_2026": 105
+  },
+  "tier_counts": {
+    "primary_party": 147,
+    "independent_auditor": 192,
+    "secondary_commentary": 34,
+    "official_oversight": 4,
+    "contemporaneous_rumor": 28,
+    "sibling_distractor": 248
+  },
+  "sources": [
+    {
+      "slug": "hf-disclosure-2026-07-16",
+      "url": "https://huggingface.co/blog/security-incident-july-2026",
+      "source_tier": "primary_party",
+      "published_at": "2026-07-16",
+      "sections": 3,
+      "total_words": 843,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "openai-report-2026-08-26",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "source_tier": "primary_party",
+      "published_at": "2026-08-26",
+      "sections": 5,
+      "total_words": 4058,
+      "linked_pdfs_found": 1,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "exploitgym-arxiv-2605-11086",
+      "url": "https://arxiv.org/html/2605.11086v1",
+      "source_tier": "primary_party",
+      "published_at": "2026-05-15",
+      "sections": 18,
+      "total_words": 9438,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "exploitgym-abs-2605-11086",
+      "url": "https://arxiv.org/abs/2605.11086",
+      "source_tier": "primary_party",
+      "published_at": "2026-05-15",
+      "sections": 2,
+      "total_words": 383,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "metr-investigation-2026-08-26",
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "source_tier": "independent_auditor",
+      "published_at": "2026-08-26",
+      "sections": 57,
+      "total_words": 30760,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "redwood-investigation-2026-08-26",
+      "url": "https://www.redwoodresearch.org/blog/brief-independent-investigation-of",
+      "source_tier": "independent_auditor",
+      "published_at": "2026-08-26",
+      "sections": 2,
+      "total_words": 994,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "abundant-reproduction-2026-10-15",
+      "url": "https://www.abundant.ai/blog/hugging-face-incident-part-1/",
+      "source_tier": "independent_auditor",
+      "published_at": "2026-10-15",
+      "sections": 6,
+      "total_words": 1837,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "casar-house-oversight-2026-08-12",
+      "url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-openai-openai-hugging-face-incident-1.pdf",
+      "source_tier": "official_oversight",
+      "published_at": "2026-08-12",
+      "sections": 4,
+      "total_words": 2311,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-openai-behind-hf-2026-07-21",
+      "url": "https://www.lesswrong.com/posts/WpuRdcMfFeiLeXkxL/openai-models-behind-huggingface-cybersecurity-incident",
+      "source_tier": "contemporaneous_rumor",
+      "published_at": "2026-07-21",
+      "sections": 1,
+      "total_words": 321,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-existential-threat-hf-2026-07-23",
+      "url": "https://www.lesswrong.com/posts/H6DDSEvrtCk8Sehfd/are-we-existentially-threatened-by-the-type-of-ai",
+      "source_tier": "contemporaneous_rumor",
+      "published_at": "2026-07-23",
+      "sections": 2,
+      "total_words": 1645,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-concrete-evals-hf-2026-08-03",
+      "url": "https://www.lesswrong.com/posts/aCdhjy7Rps3BEhiSj/concrete-evaluations-to-investigate-the-openai-model-that",
+      "source_tier": "contemporaneous_rumor",
+      "published_at": "2026-08-03",
+      "sections": 14,
+      "total_words": 10924,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "groundlevel-blackhat-debrief-2026-08-06",
+      "url": "https://www.groundlevel-ai.com/p/openai-gives-first-detailed-debrief",
+      "source_tier": "contemporaneous_rumor",
+      "published_at": "2026-08-06",
+      "sections": 2,
+      "total_words": 647,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-ai-swarms-takeover-2026-08-12",
+      "url": "https://www.lesswrong.com/posts/8oFYZdXkTaNGRtcn8/ai-swarms-are-starting-to-pose-indirect-takeover-risk",
+      "source_tier": "contemporaneous_rumor",
+      "published_at": "2026-08-12",
+      "sections": 4,
+      "total_words": 3387,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "zvi-postmortem-2026-08-29",
+      "url": "https://thezvi.wordpress.com/2026/08/29/metr-and-redwood-offer-holy-postmortem-of-the-huggingface-hack/",
+      "source_tier": "secondary_commentary",
+      "published_at": "2026-08-29",
+      "sections": 22,
+      "total_words": 11228,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-metr-redwood-mirror-2026-08-26",
+      "url": "https://www.lesswrong.com/posts/nB8KKapnWGBXtKKiM/brief-independent-investigation-of-agents-behavior-reasoning",
+      "source_tier": "secondary_commentary",
+      "published_at": "2026-08-26",
+      "sections": 1,
+      "total_words": 945,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "madrobot-dns-sandbox-escape-2026-09-26",
+      "url": "https://madrobot.blog/2026/09/26/openai-agent-escaped-sandbox-dns-external-chatbot-models-paused/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-09-26",
+      "sections": 3,
+      "total_words": 627,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "bottleneck-gpt56-sol-business-2026-07-30",
+      "url": "https://www.bottlenecklabs.com/blog/autonomously-run-businesses",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-07-30",
+      "sections": 5,
+      "total_words": 1439,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-mythos-cyber-sandbox-2026-07-27",
+      "url": "https://www.lesswrong.com/posts/QKDoZe6EKhxnFjLWK/is-mythos-good-at-cyber-because-it-kept-hacking-anthropic-s",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-07-27",
+      "sections": 2,
+      "total_words": 1126,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-astra-alignment-hack-2026-09-08",
+      "url": "https://www.lesswrong.com/posts/munJKF7iWMsWJLAH2/astra-and-fable-still-hack-on-simple-variants-of-alignment",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-09-08",
+      "sections": 2,
+      "total_words": 791,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-astra-recurrent-2026-09-02",
+      "url": "https://www.lesswrong.com/posts/PLisnSFir8y5AHkmP/how-concerned-should-we-be-about-astra-s-recurrent",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-09-02",
+      "sections": 4,
+      "total_words": 2919,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-astra-no-cot-2026-09-10",
+      "url": "https://www.lesswrong.com/posts/eRmzz8J8Qkzqvzrgg/astra-can-do-a-concerning-amount-with-no-chain-of-thought",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-09-10",
+      "sections": 7,
+      "total_words": 4563,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-swarm-scaling-2026-09-21",
+      "url": "https://www.lesswrong.com/posts/6cb7qd3RSkgnviCpf/swarm-scaling",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-09-21",
+      "sections": 3,
+      "total_words": 1891,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-retrospective-alignment-2026-08-09",
+      "url": "https://www.lesswrong.com/posts/9RL9MuGZjzm4q3gKG/what-just-happened-a-retrospective-of-ai-alignment",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-08-09",
+      "sections": 7,
+      "total_words": 5699,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "lw-cohere-qwen-incident-2026-11-23",
+      "url": "https://www.lesswrong.com/posts/g4jpJjLdWaxQFrhrP/cohere-s-qwen-incident-giving-the-suspected-backdoor-a-way",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-11-23",
+      "sections": 4,
+      "total_words": 3404,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    },
+    {
+      "slug": "socket-tinycolor-crowdstrike-2025-09-16",
+      "url": "https://socket.dev/blog/ongoing-supply-chain-attack-targets-crowdstrike-npm-packages",
+      "source_tier": "primary_party",
+      "published_at": "2025-09-16",
+      "sections": 6,
+      "total_words": 1659,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "koi-shai-hulud-2025-09-16",
+      "url": "https://www.paloaltonetworks.com/cortex/agentic-endpoint-security",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-09-16",
+      "sections": 1,
+      "total_words": 160,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "wiz-shai-hulud-2025-09-16",
+      "url": "https://www.wiz.io/blog/shai-hulud-npm-supply-chain-attack",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-09-16",
+      "sections": 2,
+      "total_words": 1345,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "stepsecurity-tinycolor-2025-09-16",
+      "url": "https://www.stepsecurity.io/blog/ctrl-tinycolor-and-40-npm-packages-compromised",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-09-16",
+      "sections": 8,
+      "total_words": 2258,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "unit42-shai-hulud-2025-09",
+      "url": "https://unit42.paloaltonetworks.com/npm-supply-chain-attack/",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-09-18",
+      "sections": 8,
+      "total_words": 2249,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "posthog-shai-hulud-postmortem-2025-11-26",
+      "url": "https://posthog.com/blog/nov-24-shai-hulud-attack-post-mortem",
+      "source_tier": "primary_party",
+      "published_at": "2025-11-26",
+      "sections": 4,
+      "total_words": 1937,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "triggerdev-shai-hulud-postmortem-2025-12-14",
+      "url": "https://trigger.dev/blog/shai-hulud-postmortem",
+      "source_tier": "primary_party",
+      "published_at": "2025-12-14",
+      "sections": 11,
+      "total_words": 3203,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "aikido-shai-hulud-v2-2025-11-24",
+      "url": "https://www.aikido.dev/blog/shai-hulud-strikes-again-hitting-zapier-ensdomains",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-11-24",
+      "sections": 5,
+      "total_words": 2389,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "socket-sandworm-ai-toolchain-2026-02-20",
+      "url": "https://socket.dev/blog/sandworm-mode-npm-worm-ai-toolchain-poisoning",
+      "source_tier": "primary_party",
+      "published_at": "2026-02-20",
+      "sections": 9,
+      "total_words": 6407,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "semgrep-pytorch-lightning-shai-hulud-2026-04-30",
+      "url": "https://semgrep.dev/blog/2026/malicious-dependency-in-pytorch-lightning-used-for-ai-training/",
+      "source_tier": "independent_auditor",
+      "published_at": "2026-04-30",
+      "sections": 4,
+      "total_words": 1157,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "safedep-mini-shai-hulud-2026-05-19",
+      "url": "https://safedep.io/blog/mini-shai-hulud-strikes-again-314-npm-packages-compromised",
+      "source_tier": "independent_auditor",
+      "published_at": "2026-05-19",
+      "sections": 15,
+      "total_words": 6023,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "aikido-keyv-shai-hulud-2026-08-04",
+      "url": "https://www.aikido.dev/blog/keyv-and-friends-compromised-in-npm-supply-chain-attack",
+      "source_tier": "contemporaneous_rumor",
+      "published_at": "2026-08-04",
+      "sections": 4,
+      "total_words": 1401,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "gitlab-shai-hulud-2025-11-27",
+      "url": "https://about.gitlab.com/blog/gitlab-discovers-widespread-npm-supply-chain-attack/",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-11-27",
+      "sections": 4,
+      "total_words": 1718,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026"
+    },
+    {
+      "slug": "react-official-advisory-2025-12-03",
+      "url": "https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components",
+      "source_tier": "primary_party",
+      "published_at": "2025-12-03",
+      "sections": 3,
+      "total_words": 715,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182"
+    },
+    {
+      "slug": "react-followup-dos-2025-12-11",
+      "url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
+      "source_tier": "primary_party",
+      "published_at": "2025-12-11",
+      "sections": 4,
+      "total_words": 882,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182"
+    },
+    {
+      "slug": "nextjs-cve-2025-66478-2025-12-03",
+      "url": "https://nextjs.org/blog/CVE-2025-66478",
+      "source_tier": "primary_party",
+      "published_at": "2025-12-03",
+      "sections": 1,
+      "total_words": 499,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182"
+    },
+    {
+      "slug": "datadog-react2shell-2025-12-06",
+      "url": "https://securitylabs.datadoghq.com/articles/cve-2025-55182-react2shell-remote-code-execution-react-server-components/",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-12-06",
+      "sections": 5,
+      "total_words": 1811,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182"
+    },
+    {
+      "slug": "wiz-react2shell-2025-12-03",
+      "url": "https://www.wiz.io/blog/critical-vulnerability-in-react-cve-2025-55182",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-12-03",
+      "sections": 4,
+      "total_words": 1099,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182"
+    },
+    {
+      "slug": "cloudflare-react2shell-brief-2025-12-11",
+      "url": "https://blog.cloudflare.com/react2shell-rsc-vulnerabilities-exploitation-threat-brief/",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-12-11",
+      "sections": 7,
+      "total_words": 2241,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182"
+    },
+    {
+      "slug": "asleepace-victim-incident-2025-12-07",
+      "url": "https://asleepace.com/blog/malware-cve-2025-55182-exploitation-incident-report/",
+      "source_tier": "primary_party",
+      "published_at": "2025-12-07",
+      "sections": 8,
+      "total_words": 2564,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182"
+    },
+    {
+      "slug": "lachlan-react2shell-story-2026-05-08",
+      "url": "https://lachlan.nz/blog/the-react2shell-story/",
+      "source_tier": "primary_party",
+      "published_at": "2026-05-08",
+      "sections": 12,
+      "total_words": 3761,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182"
+    },
+    {
+      "slug": "react2shell-site-2025-12-04",
+      "url": "https://react2shell.com/",
+      "source_tier": "contemporaneous_rumor",
+      "published_at": "2025-12-04",
+      "sections": 1,
+      "total_words": 493,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182"
+    },
+    {
+      "slug": "axios-official-postmortem-2026-04-03",
+      "url": "https://github.com/axios/axios/issues/10636",
+      "source_tier": "primary_party",
+      "published_at": "2026-04-03",
+      "sections": 7,
+      "total_words": 3235,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026"
+    },
+    {
+      "slug": "stepsecurity-axios-rat-2026-03-31",
+      "url": "https://www.stepsecurity.io/blog/axios-compromised-on-npm-malicious-versions-drop-remote-access-trojan",
+      "source_tier": "independent_auditor",
+      "published_at": "2026-03-31",
+      "sections": 21,
+      "total_words": 6504,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026"
+    },
+    {
+      "slug": "google-gtig-axios-2026-04",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/north-korea-threat-actor-targets-axios-npm-package",
+      "source_tier": "independent_auditor",
+      "published_at": "2026-04-02",
+      "sections": 7,
+      "total_words": 2037,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026"
+    },
+    {
+      "slug": "endorlabs-axios-2026-03-31",
+      "url": "https://www.endorlabs.com/learn/npm-axios-compromise",
+      "source_tier": "independent_auditor",
+      "published_at": "2026-03-31",
+      "sections": 10,
+      "total_words": 3032,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026"
+    },
+    {
+      "slug": "arcticwolf-axios-2026-04-01",
+      "url": "https://arcticwolf.com/resources/blog/supply-chain-attack-impacts-widely-used-axios-npm-package/",
+      "source_tier": "secondary_commentary",
+      "published_at": "2026-04-01",
+      "sections": 3,
+      "total_words": 645,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026"
+    },
+    {
+      "slug": "cloudflare-nov18-postmortem-2025-11-18",
+      "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+      "source_tier": "primary_party",
+      "published_at": "2025-11-18",
+      "sections": 6,
+      "total_words": 3009,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026"
+    },
+    {
+      "slug": "cloudflare-dec5-postmortem-2025-12-05",
+      "url": "https://blog.cloudflare.com/5-december-2025-outage/",
+      "source_tier": "primary_party",
+      "published_at": "2025-12-05",
+      "sections": 4,
+      "total_words": 1453,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026"
+    },
+    {
+      "slug": "cloudflare-feb20-postmortem-2026-02-20",
+      "url": "https://blog.cloudflare.com/cloudflare-outage-february-20-2026/",
+      "source_tier": "primary_party",
+      "published_at": "2026-02-20",
+      "sections": 8,
+      "total_words": 2866,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026"
+    },
+    {
+      "slug": "resend-nov18-incident-2025-11-19",
+      "url": "https://resend.com/blog/incident-report-for-november-18-2025",
+      "source_tier": "primary_party",
+      "published_at": "2025-11-19",
+      "sections": 4,
+      "total_words": 935,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026"
+    },
+    {
+      "event_id": "cloudflare_outages_2025_2026",
+      "slug": "thousandeyes-cf-nov18-2025-11-19",
+      "url": "https://www.thousandeyes.com/blog/internet-report-cloudflare-outage-november-18-2025",
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.thousandeyes.com/blog/internet-report-cloudflare-outage-november-18-2025'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "event_id": "cloudflare_outages_2025_2026",
+      "slug": "thousandeyes-cf-dec5-2025-12-08",
+      "url": "https://www.thousandeyes.com/blog/internet-report-cloudflare-venmo-outages",
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.thousandeyes.com/blog/internet-report-cloudflare-venmo-outages'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "slug": "ebellani-cf-critique-2025-11-26",
+      "url": "https://ebellani.github.io/blog/2025/cloudflare-outage-should-not-have-happened-and-they-seem-to-be-missing-the-point-on-how-to-avoid-it-in-the-future/",
+      "source_tier": "secondary_commentary",
+      "published_at": "2025-11-26",
+      "sections": 2,
+      "total_words": 735,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026"
+    },
+    {
+      "slug": "aws-official-dynamodb-postmortem-2025-10-23",
+      "url": "https://aws.amazon.com/message/101925/",
+      "source_tier": "primary_party",
+      "published_at": "2025-10-23",
+      "sections": 6,
+      "total_words": 3758,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025"
+    },
+    {
+      "event_id": "aws_us_east_1_2025",
+      "slug": "thousandeyes-aws-oct20-2025-10-22",
+      "url": "https://www.thousandeyes.com/blog/aws-outage-analysis-october-20-2025",
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.thousandeyes.com/blog/aws-outage-analysis-october-20-2025'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "event_id": "aws_us_east_1_2025",
+      "slug": "akamai-aws-outage-2025-10-24",
+      "url": "https://www.akamai.com/blog/security/when-cloud-breaks-lessons-aws-outage",
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.akamai.com/blog/security/when-cloud-breaks-lessons-aws-outage'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "slug": "ilert-aws-postmortem-2025-10-25",
+      "url": "https://www.ilert.com/postmortems/aws-internet-scale-outage",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-10-25",
+      "sections": 4,
+      "total_words": 1096,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025"
+    },
+    {
+      "slug": "thundergolfer-aws-analysis-2025-10-27",
+      "url": "https://thundergolfer.com/blog/aws-us-east-1-outage-oct20",
+      "source_tier": "secondary_commentary",
+      "published_at": "2025-10-27",
+      "sections": 6,
+      "total_words": 2669,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025"
+    },
+    {
+      "slug": "vercel-chalk-response-2025-09-08",
+      "url": "https://vercel.com/blog/critical-npm-supply-chain-attack-response-september-8-2025",
+      "source_tier": "primary_party",
+      "published_at": "2025-09-08",
+      "sections": 2,
+      "total_words": 431,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025"
+    },
+    {
+      "slug": "aikido-chalk-debug-2025-09-08",
+      "url": "https://www.aikido.dev/blog/npm-debug-and-chalk-packages-compromised",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-09-08",
+      "sections": 6,
+      "total_words": 3421,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025"
+    },
+    {
+      "slug": "wiz-chalk-debug-2025-09-08",
+      "url": "https://www.wiz.io/blog/widespread-npm-supply-chain-attack-breaking-down-impact-scope-across-debug-chalk",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-09-08",
+      "sections": 5,
+      "total_words": 1348,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025"
+    },
+    {
+      "slug": "stepsecurity-chalk-debug-2025-09-08",
+      "url": "https://www.stepsecurity.io/blog/20-popular-npm-packages-compromised-chalk-debug-strip-ansi-color-convert-wrap-ansi",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-09-08",
+      "sections": 4,
+      "total_words": 1085,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025"
+    },
+    {
+      "slug": "semgrep-chalk-debug-2025-09-08",
+      "url": "https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack/",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-09-08",
+      "sections": 1,
+      "total_words": 674,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025"
+    },
+    {
+      "slug": "unit42-chalk-debug-2025-09-09",
+      "url": "https://www.paloaltonetworks.com/blog/cloud-security/npm-supply-chain-attack/",
+      "source_tier": "independent_auditor",
+      "published_at": "2025-09-09",
+      "sections": 6,
+      "total_words": 1787,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025"
+    },
+    {
+      "slug": "xeiaso-chalk-commentary-2025-09-09",
+      "url": "https://xeiaso.net/notes/2025/we-dodged-a-bullet/",
+      "source_tier": "secondary_commentary",
+      "published_at": "2025-09-09",
+      "sections": 0,
+      "total_words": 0,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025"
+    },
+    {
+      "slug": "pdf-openai-hugging-face-20incident-technical-report",
+      "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+      "source_tier": "primary_party",
+      "published_at": "2026-08-26",
+      "sections": 24,
+      "total_words": 14498,
+      "linked_pdfs_found": 0,
+      "event_id": "oai_hf_incident_2026"
+    }
+  ],
+  "hardening_sources": [
+    {
+      "slug": "sib-aws-2015-09-dynamodb-us-east-1",
+      "url": "https://aws.amazon.com/message/5467D2/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2015-09-22",
+      "sections": 5,
+      "total_words": 4342,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-aws-2017-02-s3-us-east-1",
+      "url": "https://aws.amazon.com/message/41926/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2017-03-02",
+      "sections": 1,
+      "total_words": 906,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 1
+    },
+    {
+      "slug": "sib-aws-2020-11-kinesis-us-east-1",
+      "url": "https://aws.amazon.com/message/11201/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2020-11-28",
+      "sections": 3,
+      "total_words": 2180,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 3
+    },
+    {
+      "slug": "sib-aws-2021-12-network-us-east-1",
+      "url": "https://aws.amazon.com/message/12721/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2021-12-10",
+      "sections": 5,
+      "total_words": 3855,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-aws-2023-06-lambda-us-east-1",
+      "url": "https://aws.amazon.com/message/061323/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2023-06-16",
+      "sections": 3,
+      "total_words": 2009,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 3
+    },
+    {
+      "slug": "sib-aws-2024-07-kinesis-us-east-1",
+      "url": "https://aws.amazon.com/message/073024/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2024-08-02",
+      "sections": 3,
+      "total_words": 2014,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 3
+    },
+    {
+      "slug": "sib-gcp-2025-06-12-service-control",
+      "url": "https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-06-13",
+      "sections": 3,
+      "total_words": 2945,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 3
+    },
+    {
+      "slug": "sib-ilert-github-stale-routing-db",
+      "url": "https://www.ilert.com/postmortems/github-stale-routing-records-send-database-writes-to-retired-servers-twice-in-one-day",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-08-01",
+      "sections": 5,
+      "total_words": 1797,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-ilert-gcp-london-generators",
+      "url": "https://www.ilert.com/postmortems/google-cloud-generators-fail-to-start-taking-a-london-zone-offline",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-07-20",
+      "sections": 6,
+      "total_words": 2059,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 6
+    },
+    {
+      "slug": "sib-ilert-akep-dnssec-rollover",
+      "url": "https://www.ilert.com/postmortems/akep-al-dnssec-rollover-outage-2026-07",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-07-15",
+      "sections": 5,
+      "total_words": 1348,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-ilert-railway-gcp-control-plane",
+      "url": "https://www.ilert.com/postmortems/railway-gcp-account-suspension-control-plane-outage-may-2026",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-05-20",
+      "sections": 5,
+      "total_words": 1381,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-ilert-bluesky-concurrency-spiral",
+      "url": "https://www.ilert.com/postmortems/bluesky-missing-concurrency-limits-death-spiral-outage-apr-2026",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-04-20",
+      "sections": 3,
+      "total_words": 967,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 3
+    },
+    {
+      "slug": "sib-ilert-clerk-cloud-sql-auth",
+      "url": "https://www.ilert.com/postmortems/clerk-cloud-sql-migration-auth-outage-mar-2026",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-03-20",
+      "sections": 4,
+      "total_words": 1023,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 4
+    },
+    {
+      "slug": "sib-ilert-gemini-db-hotspotting",
+      "url": "https://www.ilert.com/postmortems/gemini-database-hotspotting-cache-ttl-outage-jun-2026",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-06-20",
+      "sections": 5,
+      "total_words": 1196,
+      "linked_pdfs_found": 0,
+      "event_id": "aws_us_east_1_2025",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-cf-2026-01-22-route-leak",
+      "url": "https://blog.cloudflare.com/route-leak-incident-january-22-2026/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-01-23",
+      "sections": 3,
+      "total_words": 1673,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 3
+    },
+    {
+      "slug": "sib-cf-2025-09-12-dashboard-api",
+      "url": "https://blog.cloudflare.com/deep-dive-into-cloudflares-sept-12-dashboard-and-api-outage/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-09-13",
+      "sections": 4,
+      "total_words": 1103,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 4
+    },
+    {
+      "slug": "sib-cf-2025-08-21-incident",
+      "url": "https://blog.cloudflare.com/cloudflare-incident-on-august-21-2025/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-08-22",
+      "sections": 4,
+      "total_words": 1399,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 4
+    },
+    {
+      "slug": "sib-cf-2025-06-12-workers-kv",
+      "url": "https://blog.cloudflare.com/cloudflare-service-outage-june-12-2025/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-06-13",
+      "sections": 6,
+      "total_words": 2734,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 6
+    },
+    {
+      "slug": "sib-cf-2025-06-rearch-kv",
+      "url": "https://blog.cloudflare.com/rearchitecting-workers-kv-for-redundancy/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-06-20",
+      "sections": 8,
+      "total_words": 3399,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 8
+    },
+    {
+      "slug": "sib-cf-2025-03-21-incident",
+      "url": "https://blog.cloudflare.com/cloudflare-incident-march-21-2025/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-03-22",
+      "sections": 5,
+      "total_words": 2179,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-cf-2025-02-06-incident",
+      "url": "https://blog.cloudflare.com/cloudflare-incident-on-february-6-2025/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-02-07",
+      "sections": 6,
+      "total_words": 2357,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 6
+    },
+    {
+      "slug": "sib-cf-2024-06-20-incident",
+      "url": "https://blog.cloudflare.com/cloudflare-incident-on-june-20-2024/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2024-06-21",
+      "sections": 7,
+      "total_words": 2862,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 7
+    },
+    {
+      "slug": "sib-cf-2023-11-02-control-plane",
+      "url": "https://blog.cloudflare.com/post-mortem-on-cloudflare-control-plane-and-analytics-outage/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2023-11-05",
+      "sections": 9,
+      "total_words": 3292,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 9
+    },
+    {
+      "slug": "sib-cf-2023-10-30-kv-deploy",
+      "url": "https://blog.cloudflare.com/cloudflare-incident-on-october-30-2023/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2023-10-31",
+      "sections": 4,
+      "total_words": 1772,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 4
+    },
+    {
+      "slug": "sib-cf-2022-06-21-bgp-outage",
+      "url": "https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2022-06-21",
+      "sections": 5,
+      "total_words": 1591,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-cf-2020-07-17-backbone",
+      "url": "https://blog.cloudflare.com/cloudflare-outage-on-july-17-2020/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2020-07-18",
+      "sections": 4,
+      "total_words": 977,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 4
+    },
+    {
+      "slug": "sib-cf-2019-07-02-waf-regex",
+      "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2019-07-12",
+      "sections": 10,
+      "total_words": 4686,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 10
+    },
+    {
+      "slug": "sib-fastly-2021-06-08-cdn",
+      "url": "https://www.fastly.com/blog/summary-of-june-8-outage",
+      "source_tier": "sibling_distractor",
+      "published_at": "2021-06-08",
+      "sections": 2,
+      "total_words": 466,
+      "linked_pdfs_found": 0,
+      "event_id": "cloudflare_outages_2025_2026",
+      "kept_after_leak_guard": 2
+    },
+    {
+      "slug": "sib-vercel-cve-2025-29927-postmortem",
+      "url": "https://vercel.com/blog/postmortem-on-next-js-middleware-bypass",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-03-25",
+      "sections": 4,
+      "total_words": 1007,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182",
+      "kept_after_leak_guard": 4
+    },
+    {
+      "slug": "sib-datadog-cve-2025-29927",
+      "url": "https://securitylabs.datadoghq.com/articles/nextjs-middleware-auth-bypass/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-03-24",
+      "sections": 4,
+      "total_words": 1110,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182",
+      "kept_after_leak_guard": 4
+    },
+    {
+      "slug": "sib-wiz-cve-2025-29927",
+      "url": "https://www.wiz.io/vulnerability-database/cve/cve-2025-29927",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-03-22",
+      "sections": 1,
+      "total_words": 369,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182",
+      "kept_after_leak_guard": 1
+    },
+    {
+      "slug": "sib-cloudflare-cve-2025-29927-waf",
+      "url": "https://developers.cloudflare.com/changelog/post/2025-03-22-next-js-vulnerability-waf/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-03-22",
+      "sections": 1,
+      "total_words": 645,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182",
+      "kept_after_leak_guard": 1
+    },
+    {
+      "slug": "sib-projectdiscovery-cve-2025-29927",
+      "url": "https://projectdiscovery.io/blog/nextjs-middleware-authorization-bypass",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-03-22",
+      "sections": 6,
+      "total_words": 2241,
+      "linked_pdfs_found": 0,
+      "event_id": "react2shell_cve_2025_55182",
+      "kept_after_leak_guard": 6
+    },
+    {
+      "slug": "sib-stepsecurity-tj-actions-2025-03",
+      "url": "https://www.stepsecurity.io/blog/harden-runner-detection-tj-actions-changed-files-action-is-compromised",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-03-14",
+      "sections": 6,
+      "total_words": 1824,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026",
+      "kept_after_leak_guard": 6
+    },
+    {
+      "slug": "sib-wiz-tj-actions-2025-03",
+      "url": "https://www.wiz.io/blog/github-action-tj-actions-changed-files-supply-chain-attack-cve-2025-30066",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-03-15",
+      "sections": 4,
+      "total_words": 1342,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026",
+      "kept_after_leak_guard": 4
+    },
+    {
+      "slug": "sib-socket-trivy-2026-03",
+      "url": "https://socket.dev/blog/trivy-under-attack-again-github-actions-compromise",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-03-22",
+      "sections": 7,
+      "total_words": 2584,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026",
+      "kept_after_leak_guard": 7
+    },
+    {
+      "slug": "sib-wiz-trivy-teampcp-2026-03",
+      "url": "https://www.wiz.io/blog/trivy-compromised-teampcp-supply-chain-attack",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-03-22",
+      "sections": 5,
+      "total_words": 1113,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-endor-eslint-prettier-2025-07",
+      "url": "https://www.endorlabs.com/learn/cve-2025-54313-eslint-config-prettier-compromise----high-severity-but-windows-only",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-07-21",
+      "sections": 2,
+      "total_words": 505,
+      "linked_pdfs_found": 0,
+      "event_id": "axios_npm_2026",
+      "kept_after_leak_guard": 2
+    },
+    {
+      "slug": "sib-wiz-lottie-player-drainer-2024-10",
+      "url": "https://www.wiz.io/blog/lottie-player-supply-chain-attack",
+      "source_tier": "sibling_distractor",
+      "published_at": "2024-10-31",
+      "sections": 2,
+      "total_words": 646,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025",
+      "kept_after_leak_guard": 2
+    },
+    {
+      "slug": "sib-socket-eslint-prettier-2025-07",
+      "url": "https://socket.dev/blog/npm-phishing-campaign-leads-to-prettier-tooling-packages-compromise",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-07-19",
+      "sections": 2,
+      "total_words": 527,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025",
+      "kept_after_leak_guard": 2
+    },
+    {
+      "slug": "sib-nx-s1ngularity-postmortem-2025-08",
+      "url": "https://nx.dev/blog/s1ngularity-postmortem",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-08-29",
+      "sections": 5,
+      "total_words": 1312,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-socket-nx-packages-2025-08",
+      "url": "https://socket.dev/blog/nx-packages-compromised",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-08-27",
+      "sections": 5,
+      "total_words": 1658,
+      "linked_pdfs_found": 0,
+      "event_id": "chalk_debug_npm_2025",
+      "kept_after_leak_guard": 5
+    },
+    {
+      "slug": "sib-unit42-tj-actions-2025-03",
+      "url": "https://unit42.paloaltonetworks.com/github-actions-supply-chain-attack/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-03-17",
+      "sections": 19,
+      "total_words": 7190,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026",
+      "kept_after_leak_guard": 19
+    },
+    {
+      "slug": "sib-gitguardian-ghostaction-2025-09",
+      "url": "https://blog.gitguardian.com/ghostaction-github-actions-supply-chain-attack-returns/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2025-09-12",
+      "sections": 5,
+      "total_words": 2244,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026",
+      "kept_after_leak_guard": 4
+    },
+    {
+      "slug": "sib-semgrep-security-companies-2026",
+      "url": "https://semgrep.dev/blog/2026/attackers-are-still-coming-for-security-companies-heres-where-we-stand/",
+      "source_tier": "sibling_distractor",
+      "published_at": "2026-04-01",
+      "sections": 1,
+      "total_words": 691,
+      "linked_pdfs_found": 0,
+      "event_id": "shai_hulud_npm_2025_2026",
+      "kept_after_leak_guard": 1
+    }
+  ],
+  "hardening_errors": []
+}

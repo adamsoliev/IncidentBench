@@ -1,0 +1,11 @@
+{
+  "skipped": false,
+  "real_count": 653,
+  "synth_count": 148,
+  "unique_synth_donor_urls": 16,
+  "cv_folds": 5,
+  "stratified_auroc_raw": 0.9601,
+  "group_kfold_auroc_by_donor_url": 0.5105,
+  "auroc": 0.5105,
+  "passed_target_le_0_58": true
+}

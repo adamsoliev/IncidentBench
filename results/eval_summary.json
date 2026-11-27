@@ -1,0 +1,263 @@
+{
+  "dataset": "IncidentBench (2025-2026 Multi-Party Technical Incidents)",
+  "retrieval_backend": "Turbopuffer (gcp-us-central1)",
+  "embedding_model": "qwen/qwen3-embedding-8b",
+  "rerank_model": "zeroentropy/zerank-2",
+  "n_corpus_docs": 801,
+  "n_questions": 93,
+  "elapsed_s": 277.49,
+  "models": [
+    {
+      "model_key": "bm25_10",
+      "label": "BM25 @10",
+      "kind": "non_agentic",
+      "metrics": {
+        "n_questions": 93.0,
+        "ndcg": 0.5528,
+        "recall": 0.6918,
+        "precision": 0.1409,
+        "f1": 0.2338,
+        "dnf_ndcg": 0.5558,
+        "dnf_recall": 0.6971,
+        "dnf_f1": 0.237,
+        "num_reported": 10.0,
+        "perfect_ndcg_rate": 0.0645,
+        "full_recall_rate": 0.4731
+      },
+      "ndcg_by_event": {
+        "aws_us_east_1_2025": 0.5689,
+        "axios_npm_2026": 0.5136,
+        "chalk_debug_npm_2025": 0.4122,
+        "cloudflare_outages_2025_2026": 0.6363,
+        "oai_hf_incident_2026": 0.5303,
+        "react2shell_cve_2025_55182": 0.5414,
+        "shai_hulud_npm_2025_2026": 0.6702
+      }
+    },
+    {
+      "model_key": "vector_only_10",
+      "label": "Vector only @10",
+      "kind": "baseline",
+      "metrics": {
+        "n_questions": 93.0,
+        "ndcg": 0.475,
+        "recall": 0.5914,
+        "precision": 0.1204,
+        "f1": 0.1999,
+        "dnf_ndcg": 0.4815,
+        "dnf_recall": 0.595,
+        "dnf_f1": 0.2015,
+        "num_reported": 10.0,
+        "perfect_ndcg_rate": 0.086,
+        "full_recall_rate": 0.3441
+      },
+      "ndcg_by_event": {
+        "aws_us_east_1_2025": 0.574,
+        "axios_npm_2026": 0.5078,
+        "chalk_debug_npm_2025": 0.4814,
+        "cloudflare_outages_2025_2026": 0.5446,
+        "oai_hf_incident_2026": 0.1568,
+        "react2shell_cve_2025_55182": 0.3333,
+        "shai_hulud_npm_2025_2026": 0.5417
+      }
+    },
+    {
+      "model_key": "hybrid_rrf_10",
+      "label": "Hybrid RRF @10",
+      "kind": "non_agentic",
+      "metrics": {
+        "n_questions": 93.0,
+        "ndcg": 0.5576,
+        "recall": 0.6792,
+        "precision": 0.1387,
+        "f1": 0.2301,
+        "dnf_ndcg": 0.5658,
+        "dnf_recall": 0.6792,
+        "dnf_f1": 0.2315,
+        "num_reported": 10.0,
+        "perfect_ndcg_rate": 0.129,
+        "full_recall_rate": 0.4731
+      },
+      "ndcg_by_event": {
+        "aws_us_east_1_2025": 0.6532,
+        "axios_npm_2026": 0.5361,
+        "chalk_debug_npm_2025": 0.4716,
+        "cloudflare_outages_2025_2026": 0.6689,
+        "oai_hf_incident_2026": 0.2736,
+        "react2shell_cve_2025_55182": 0.6399,
+        "shai_hulud_npm_2025_2026": 0.6474
+      }
+    },
+    {
+      "model_key": "rerank_zerank2_10",
+      "label": "Rerank (zerank-2)",
+      "kind": "non_agentic",
+      "metrics": {
+        "n_questions": 93.0,
+        "ndcg": 0.6208,
+        "recall": 0.6989,
+        "precision": 0.143,
+        "f1": 0.2371,
+        "dnf_ndcg": 0.6317,
+        "dnf_recall": 0.7061,
+        "dnf_f1": 0.2404,
+        "num_reported": 10.0,
+        "perfect_ndcg_rate": 0.129,
+        "full_recall_rate": 0.4731
+      },
+      "ndcg_by_event": {
+        "aws_us_east_1_2025": 0.6932,
+        "axios_npm_2026": 0.5146,
+        "chalk_debug_npm_2025": 0.5152,
+        "cloudflare_outages_2025_2026": 0.7262,
+        "oai_hf_incident_2026": 0.3954,
+        "react2shell_cve_2025_55182": 0.8102,
+        "shai_hulud_npm_2025_2026": 0.8281
+      }
+    },
+    {
+      "model_key": "rerank_cohere35_10",
+      "label": "Rerank (cohere-3.5)",
+      "kind": "non_agentic",
+      "metrics": {
+        "n_questions": 93.0,
+        "ndcg": 0.6416,
+        "recall": 0.6935,
+        "precision": 0.1419,
+        "f1": 0.2353,
+        "dnf_ndcg": 0.6437,
+        "dnf_recall": 0.6989,
+        "dnf_f1": 0.2371,
+        "num_reported": 10.0,
+        "perfect_ndcg_rate": 0.2151,
+        "full_recall_rate": 0.4731
+      },
+      "ndcg_by_event": {
+        "aws_us_east_1_2025": 0.7353,
+        "axios_npm_2026": 0.5564,
+        "chalk_debug_npm_2025": 0.5311,
+        "cloudflare_outages_2025_2026": 0.7298,
+        "oai_hf_incident_2026": 0.4778,
+        "react2shell_cve_2025_55182": 0.8301,
+        "shai_hulud_npm_2025_2026": 0.745
+      }
+    },
+    {
+      "model_key": "rerank_voyage3_10",
+      "label": "Rerank (voyage-3)",
+      "kind": "non_agentic",
+      "metrics": {
+        "n_questions": 93.0,
+        "ndcg": 0.6787,
+        "recall": 0.7312,
+        "precision": 0.1495,
+        "f1": 0.2479,
+        "dnf_ndcg": 0.6854,
+        "dnf_recall": 0.733,
+        "dnf_f1": 0.2494,
+        "num_reported": 10.0,
+        "perfect_ndcg_rate": 0.2473,
+        "full_recall_rate": 0.5376
+      },
+      "ndcg_by_event": {
+        "aws_us_east_1_2025": 0.7013,
+        "axios_npm_2026": 0.5851,
+        "chalk_debug_npm_2025": 0.5927,
+        "cloudflare_outages_2025_2026": 0.7757,
+        "oai_hf_incident_2026": 0.5216,
+        "react2shell_cve_2025_55182": 0.8443,
+        "shai_hulud_npm_2025_2026": 0.8397
+      }
+    },
+    {
+      "model_key": "claude_haiku",
+      "label": "Claude Haiku",
+      "kind": "agentic",
+      "metrics": {
+        "n_questions": 93.0,
+        "ndcg": 0.6726,
+        "recall": 0.6738,
+        "precision": 0.5324,
+        "f1": 0.5835,
+        "dnf_ndcg": 0.6802,
+        "dnf_recall": 0.681,
+        "dnf_f1": 0.5906,
+        "num_reported": 2.8817,
+        "perfect_ndcg_rate": 0.3763,
+        "full_recall_rate": 0.4839
+      },
+      "ndcg_by_event": {
+        "aws_us_east_1_2025": 0.8239,
+        "axios_npm_2026": 0.6728,
+        "chalk_debug_npm_2025": 0.6444,
+        "cloudflare_outages_2025_2026": 0.7685,
+        "oai_hf_incident_2026": 0.3644,
+        "react2shell_cve_2025_55182": 0.6131,
+        "shai_hulud_npm_2025_2026": 0.6267
+      },
+      "avg_turns": 3.59,
+      "avg_search_calls": 3.26,
+      "avg_read_calls": 4.33
+    },
+    {
+      "model_key": "claude_sonnet",
+      "label": "Claude Sonnet",
+      "kind": "agentic",
+      "metrics": {
+        "n_questions": 93.0,
+        "ndcg": 0.7539,
+        "recall": 0.7455,
+        "precision": 0.672,
+        "f1": 0.6991,
+        "dnf_ndcg": 0.7596,
+        "dnf_recall": 0.7509,
+        "dnf_f1": 0.7034,
+        "num_reported": 2.4624,
+        "perfect_ndcg_rate": 0.5376,
+        "full_recall_rate": 0.5806
+      },
+      "ndcg_by_event": {
+        "aws_us_east_1_2025": 0.9009,
+        "axios_npm_2026": 0.7301,
+        "chalk_debug_npm_2025": 0.6659,
+        "cloudflare_outages_2025_2026": 0.7918,
+        "oai_hf_incident_2026": 0.5633,
+        "react2shell_cve_2025_55182": 0.6667,
+        "shai_hulud_npm_2025_2026": 0.9447
+      },
+      "avg_turns": 3.47,
+      "avg_search_calls": 3.87,
+      "avg_read_calls": 3.88
+    },
+    {
+      "model_key": "deepseek_v4_1_flash_1x",
+      "label": "DeepSeek-V4.1 (1x, n=91)",
+      "kind": "agentic",
+      "metrics": {
+        "n_questions": 91.0,
+        "ndcg": 0.7703,
+        "recall": 0.7766,
+        "precision": 0.6903,
+        "f1": 0.7227,
+        "dnf_ndcg": 0.7712,
+        "dnf_recall": 0.7821,
+        "dnf_f1": 0.7264,
+        "num_reported": 2.6374,
+        "perfect_ndcg_rate": 0.5275,
+        "full_recall_rate": 0.6374
+      },
+      "ndcg_by_event": {
+        "aws_us_east_1_2025": 0.8843,
+        "axios_npm_2026": 0.7597,
+        "chalk_debug_npm_2025": 0.7303,
+        "cloudflare_outages_2025_2026": 0.8543,
+        "oai_hf_incident_2026": 0.5236,
+        "react2shell_cve_2025_55182": 0.6667,
+        "shai_hulud_npm_2025_2026": 0.7696
+      },
+      "avg_turns": 5.95,
+      "avg_search_calls": 7.13,
+      "avg_read_calls": 5.19
+    }
+  ]
+}
